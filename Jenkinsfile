@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'your-dockerhub-username/jenkins-demo'
+        DOCKER_IMAGE = 'priya1405/test5'
         DOCKER_CREDENTIALS = 'dockerhub-credentials'
     }
 
